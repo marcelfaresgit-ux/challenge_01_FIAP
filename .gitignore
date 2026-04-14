@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# Data and artifacts
+data/artifacts/
+data/processed/
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
